@@ -4,14 +4,11 @@ Currently MS Computer Science @ Northeastern University. Former architect at SOM
 
 ## What I'm building
 
-**[Cria Design](https://cria.design)** — AI-powered 3D modeling tool. Type what you want, get geometry. Built with React, Three.js, and LLM APIs. Real-time collab, GLTF/STL export.
-
 **[WhisperO](https://github.com/ParkerCai/WhisperO)** — Push-to-talk dictation. Hold hotkey, speak, text appears at your cursor. Cross-platform, local-first with faster-whisper, optional server backend.
 
 **[Parallel AI](https://parallelai.app)** — Multi-platform AI chat aggregator extension for Chrome.
 
-**[OVA.design](https://ova.design)** — 3D portfolio platform I co-founded. 20+ client projects delivered including a multi-year Decentraland partnership.
-
+**[OVA.design](https://ova.design)** — 3D reconstruction platform.
 
 ## Tech
 
